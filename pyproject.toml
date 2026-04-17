@@ -1,0 +1,12 @@
+[project]
+name = "wordfreq-cli"
+version = "0.1.0"
+description = "Count word frequencies in text files with stable tie handling."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Diogo Silva" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/helifez/wordfreq-cli"
